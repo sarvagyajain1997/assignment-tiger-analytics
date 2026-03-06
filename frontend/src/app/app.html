@@ -1,0 +1,22 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary mb-4 shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <i class="bi bi-tags-fill me-2"></i> Retail Price Manager
+    </a>
+  </div>
+</nav>
+
+<div class="container pb-5">
+  <div class="row mb-4">
+    <div class="col-12">
+      <!-- Pass a reference to the grid so the upload can trigger a refresh -->
+      <app-upload (click)="grid.refreshData()"></app-upload>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-12">
+      <app-pricing-grid #grid></app-pricing-grid>
+    </div>
+  </div>
+</div>

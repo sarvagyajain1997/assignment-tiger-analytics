@@ -1,0 +1,20 @@
+<div class="card mb-4 shadow-sm">
+  <div class="card-header bg-primary text-white">
+    <h5 class="mb-0">Upload Pricing Feed</h5>
+  </div>
+  <div class="card-body">
+    <p class="card-text text-muted">Upload a CSV file containing: Store ID, SKU, Product Name, Price, Date</p>
+    
+    <div class="input-group mb-3">
+      <input type="file" class="form-control" id="csvFile" accept=".csv" (change)="onFileSelected($event)">
+      <button class="btn btn-primary" type="button" [disabled]="!selectedFile || isUploading" (click)="onUpload()">
+        <span *ngIf="isUploading" class="spinner-border spinner-border-sm me-2" role="status" aria-hidden="true"></span>
+        Upload CSV
+      </button>
+    </div>
+
+    <div *ngIf="message" class="alert mt-3" [ngClass]="isError ? 'alert-danger' : 'alert-success'" role="alert">
+      {{ message }}
+    </div>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* Bootswatch Zephyr Theme Import */
+@import 'bootswatch/dist/zephyr/bootstrap.min.css';
+
+/* Bootstrap Icons (Optional but recommended for UI look) */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+
+body {
+    background-color: #f8f9fa;
+}
